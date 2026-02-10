@@ -4,7 +4,7 @@ This repository contains a simple Python script (linear_regression.py) that calc
 # Project Overview
 This is project of Numpy in which we are calculating mean and intercept of line and we are just  drawing an equation for a  best fit line 
 
- **Tech Stack**
+  # Tech Stack
  ->Python
  ->numpy
  ->Tkinter
