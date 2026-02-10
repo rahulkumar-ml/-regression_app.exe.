@@ -1,1 +1,1 @@
-# -regression_app.exe.
+This repository contains a simple Python script (linear_regression.py) that calculates and plots the line of best fit for a given dataset using the principles of linear regression. It uses the numpy library for numerical operations and ,Tkinter for creating its GUI
